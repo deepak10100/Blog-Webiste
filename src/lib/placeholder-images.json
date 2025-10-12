@@ -1,0 +1,100 @@
+{
+  "placeholderImages": [
+    {
+      "id": "post-1",
+      "description": "A stunning view of mountains at sunrise",
+      "imageUrl": "https://picsum.photos/seed/1/600/400",
+      "imageHint": "mountain sunrise"
+    },
+    {
+      "id": "post-2",
+      "description": "A bustling city street in Tokyo at night",
+      "imageUrl": "https://picsum.photos/seed/2/600/400",
+      "imageHint": "tokyo night"
+    },
+    {
+      "id": "post-3",
+      "description": "A tranquil beach with turquoise water",
+      "imageUrl": "https://picsum.photos/seed/3/600/400",
+      "imageHint": "tranquil beach"
+    },
+    {
+      "id": "post-4",
+      "description": "An ancient temple surrounded by jungle",
+      "imageUrl": "https://picsum.photos/seed/4/600/400",
+      "imageHint": "ancient temple"
+    },
+    {
+      "id": "post-5",
+      "description": "A colorful market in Morocco",
+      "imageUrl": "https://picsum.photos/seed/5/600/400",
+      "imageHint": "morocco market"
+    },
+    {
+      "id": "post-6",
+      "description": "A modern architectural building in a city",
+      "imageUrl": "https://picsum.photos/seed/6/600/400",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "featured-1",
+      "description": "The Eiffel Tower in Paris",
+      "imageUrl": "https://picsum.photos/seed/101/1200/600",
+      "imageHint": "paris eiffel"
+    },
+    {
+      "id": "featured-2",
+      "description": "Santorini with its white buildings and blue domes",
+      "imageUrl": "https://picsum.photos/seed/102/1200/600",
+      "imageHint": "santorini greece"
+    },
+    {
+      "id": "featured-3",
+      "description": "A gondola in the canals of Venice",
+      "imageUrl": "https://picsum.photos/seed/103/1200/600",
+      "imageHint": "venice canals"
+    },
+    {
+      "id": "featured-4",
+      "description": "Northern lights over a snowy landscape",
+      "imageUrl": "https://picsum.photos/seed/104/1200/600",
+      "imageHint": "northern lights"
+    },
+    {
+      "id": "featured-5",
+      "description": "The great wall of China",
+      "imageUrl": "https://picsum.photos/seed/105/1200/600",
+      "imageHint": "great wall"
+    },
+    {
+      "id": "avatar-1",
+      "description": "User avatar 1",
+      "imageUrl": "https://picsum.photos/seed/201/40/40",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "User avatar 2",
+      "imageUrl": "https://picsum.photos/seed/202/40/40",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "User avatar 3",
+      "imageUrl": "https://picsum.photos/seed/203/40/40",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "avatar-4",
+      "description": "User avatar 4",
+      "imageUrl": "https://picsum.photos/seed/204/40/40",
+      "imageHint": "traveler portrait"
+    },
+    {
+      "id": "about-us",
+      "description": "Team of travelers",
+      "imageUrl": "https://picsum.photos/seed/301/800/600",
+      "imageHint": "travel group"
+    }
+  ]
+}
